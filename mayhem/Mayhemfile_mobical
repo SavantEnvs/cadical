@@ -1,0 +1,8 @@
+project: savantenvs/cadical
+target: mobical
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mobical/testsuite
+cmds:
+  - cmd: /mayhem/mobical --do-not-fork --enforce-contracts @@
+    timeout: 10

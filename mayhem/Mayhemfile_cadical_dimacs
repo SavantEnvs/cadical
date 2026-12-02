@@ -1,0 +1,9 @@
+project: savantenvs/cadical
+target: cadical_dimacs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cadical_dimacs/testsuite
+cmds:
+  - cmd: /mayhem/cadical_dimacs
+    libfuzzer: true
+    timeout: 10

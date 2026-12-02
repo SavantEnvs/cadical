@@ -1,0 +1,9 @@
+project: savantenvs/cadical
+target: cadical_lrat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cadical_lrat/testsuite
+cmds:
+  - cmd: /mayhem/cadical_lrat
+    libfuzzer: true
+    timeout: 10
